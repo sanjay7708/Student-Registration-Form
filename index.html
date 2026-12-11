@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="">
+        <label for="">Full Name:</label>
+        <br>
+        <input type="text" placeholder="Enter you full name" required>
+
+        <br>
+        
+
+        <label for="">Email:</label>
+        <br>
+        <input type="email" placeholder="Enter you email" required>
+        <br>
+        
+        <label for="">Password:</label>
+        <br>
+        <input type="password" placeholder="password" required>
+        <br>
+        
+        <p>Gender:</p>
+        <label for="male"><input type="radio" name="gender" id="male" required>Male</label>
+        <label for="female"><input type="radio" name="gender" id="female" required>Female</label>
+        
+        <br>
+        <p>Skills:</p>
+        <label for="html"><input type="checkbox" id="html">HTML</label>
+        <label for="css"><input type="checkbox" id="css">CSS</label>
+        <label for="JavaScript"><input type="checkbox" id="JavaScript">JavaScript</label>
+        <br>
+        <label for="">Date of Birth:</label>
+        <br>
+        <input type="date" required>
+        <br>
+        
+        <button type="submit">Register</button>
+    </form>
+    <hr>
+    <h2>Submitted Students Data</h2>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Gender</th>
+            <th>Skills</th>
+            <th>DOB</th>
+        </tr>
+        <tr>
+            <td>Alice</td>
+            <td>alice@example.com</td>
+            <td>Female</td>
+            <td>Html,Css</td>
+            <td>09/12/2002</td>
+        </tr>
+        <tr>
+            <td>BOB</td>
+            <td>bob@example.com</td>
+            <td>Male</td>
+            <td>Java Script</td>
+            <td>14/10/2000</td>
+        </tr>
+    </table>
+</body>
+</html>
